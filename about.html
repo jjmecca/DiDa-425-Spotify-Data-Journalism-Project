@@ -79,7 +79,7 @@
             <h2 class="source-code-pro" id='target2' style="font-size: 80px; padding-bottom: 0%; opacity: 1;">the Data</h2> <!-- Textilate this! -->
           </div>
       </main>
-    <div class="container-fluid justify-content-center align-items-center" style="margin-top: 100px;">
+    <div class="container-fluid justify-content-center align-items-center" style="margin-top: 25px;">
       <div class="accordion">
         <div class="accordion-item" id="accordionExample">
           <h2 class="accordion-header" id="headingOne">
@@ -89,83 +89,55 @@
           </h2>
           <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
             <div class="accordion-body">
-              <p>This data was obtained from the New York Civil Liberties Union (NYCLU), which has compiled and released NYPD stop-and-frisk records through public information requests. The NYCLU makes this data accessible to help the public understand how stop-and-frisk is practiced across New York City. You can find more information and download the dataset <a href="https://www.nyclu.org/data/stop-and-frisk-data#about-data">here</a>.</p>
+              <p>Our dataset was collected using two third-party sources: Spotify Scraper and the ReccoBeats API. Spotify Scraper was used to gather public playlist and track information, while ReccoBeats provided the musical characteristics associated with each track.</p>
             </div>
           </div>
         </div>
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingTwo">
             <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo">
-              Time Period
+             What’s Included
             </button>
           </h2>
           <div id="collapseTwo" class="accordion-collapse collapse show" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
             <div class="accordion-body">
-             <p>The full dataset spans from 2003 to 2023, covering two decades of stop-and-frisk activity in New York City. This website focuses on the most recent data available, 2023, to explore how these practices persist today and to provide a current snapshot of racial disparities in police encounters.</p>
+            <p>The dataset includes 21 playlist keywords representing different activities, events, and emotions. Each track is associated with information such as its title, artist, playlist, and musical characteristics, including tempo, key, acousticness, instrumentalness, danceability, and popularity.</p>
             </div>
           </div>
         </div>
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingThree">
             <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
-             What’s Included
+            Data Limitations
             </button>
           </h2>
           <div id="collapseThree" class="accordion-collapse collapse show" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
             <div class="accordion-body">
-              
-            <p>The dataset contains detailed information for each individual stop recorded by the NYPD. This includes:
-
-              <ul>
-                <li>Date, time, and location of the stop</li>
-                <li>Officer details: rank, command, uniform status, and ID visibility</li>
-                <li>Initiation method: how and why the stop was initiated</li>
-                <li>Suspect demographics: race, gender, age, height, weight, etc.</li>
-                <li>Actions taken: whether the person was frisked, searched, arrested, or issued a summons</li>
-                <li>Use of force: handcuffing, drawing weapons, restraints, etc.</li>
-                <li>Whether weapons or contraband were found</li>
-                <li>Legal justifications for searches or arrests</li>
-                <li>Observed behaviors that led to the stop (e.g., matching a lookout, proximity to crime scene)</li>
-              </ul>
-
-              This level of detail allows for in-depth analysis of police behavior, transparency, and racial patterns.</p>
-
+              <p>Our dataset represents a sample of Spotify playlists rather than the platform as a whole. Because we used 21 selected keywords and third-party data sources, some playlists or track information may be missing or inconsistent. Additionally, our exploratory analysis identifies patterns and relationships but cannot establish why they occur.</p>
             </div>
           </div>
         </div>
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingFour">
             <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="true" aria-controls="collapseFour">
-            Data Limitations
+              Purpose
             </button>
           </h2>
           <div id="collapseFour" class="accordion-collapse collapse show" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
             <div class="accordion-body">
-              <p>The data comes directly from NYPD officers' self-reported accounts and is subject to human error, omission, and bias. Many fields are incomplete or inconsistently filled out, and some stops may not be documented at all. Categories like race or reason for stop rely on officers’ subjective judgment and may not reflect reality. These limitations must be kept in mind when drawing conclusions from the data.</p>
+              <p>This project explores how the purpose of a playlist relates to the music it contains. By examining musical characteristics, song popularity, and artist representation, we aim to uncover patterns across different listening contexts and better understand how people organize and discover music.</p>
             </div>
           </div>
         </div>
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingFive">
             <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="true" aria-controls="collapseFive">
-              Purpose
+              History
             </button>
           </h2>
           <div id="collapseFive" class="accordion-collapse collapse show" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
             <div class="accordion-body">
-              <p>This project aims to shed light on racial disparities in stop-and-frisk encounters using data visualization and statistical analysis. By focusing on the 2023 dataset, it highlights how Black and Brown communities are still disproportionately targeted. The goal is not only to inform the public but also to prompt dialogue about accountability, fairness, and the need for reform in policing practices.</p>
-            </div>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="headingSix">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="true" aria-controls="collapseSix">
-              History
-            </button>
-          </h2>
-          <div id="collapseSix" class="accordion-collapse collapse show" aria-labelledby="headingSix" data-bs-parent="#accordionExample">
-            <div class="accordion-body">
-              <p>To see a timeline of the dataset's history, click <a style="text-decoration: underline;"  href="history.html">here</a>.</p>
+              <p>Spotify has gradually restricted access to parts of its public API, including features previously used to retrieve playlist information and track audio characteristics. To work around these limitations, we combined Spotify Scraper with the ReccoBeats API, allowing us to build our own dataset and investigate relationships between playlist topics and musical attributes.</p>
             </div>
           </div>
         </div>
@@ -174,7 +146,7 @@
     <!-- END MAIN CONTENT-->
 
     <!-- BEGIN FOOTER -->
-    <footer class="text-center text-lg-start text-white" style="background-color: #141f2a">
+    <footer class="text-center text-lg-start text-white" style="background-color: var(--bg-secondary);">
         <!-- Grid container -->
         <div id="footer" class="container p-4 pb-0">
           <!-- Section: Links -->
@@ -191,67 +163,67 @@
                 </p>
               </div>
               <!-- Grid column -->
-  
+
               <hr class="w-100 clearfix d-md-none" />
-  
+
               <hr class="w-100 clearfix d-md-none" />
-  
+
               <!-- Grid column -->
               <hr class="w-100 clearfix d-md-none" />
-  
+
               <!-- Grid column -->
               <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
                 <h6 id='scrollspyHeading6' class="text-uppercase mb-4 font-weight-bold">Contact</h6>
-                <p><i class="fas fa-home mr-3"></i> Center Moriches, NY 11934, US</p>
-                <p><i class="fas fa-envelope mr-3"></i> jaketmecca@gmail.com</p>
-                <p><i class="fas fa-phone mr-3"></i> +1 (631) 655-9666</p>
+                <p><i class="fas fa-home mr-3"></i> jaketmecca@gmail.com</p>
+                <p><i class="fas fa-envelope mr-3"></i> email2@gmail.com</p>
+                <p><i class="fas fa-phone mr-3"></i> email3@gmail.com</p>
               </div>
               <!-- Grid column -->
-  
+
               <!-- Grid column -->
               <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
-                <h6 class="text-uppercase mb-4 font-weight-bold">Follow me!</h6>
-  
+                <h6 class="text-uppercase mb-4 font-weight-bold">Follow us!</h6>
+
                 <!-- Facebook -->
                 <a
                   class="btn btn-primary btn-floating m-1"
-                  style="background-color: #3b5998"
+                  style="background-color: #1DB954"
                   href="#!"
                   role="button"
                   ><i class="fab fa-facebook-f"></i
                   ></a>
-  
+
                 <!-- Twitter -->
                 <a
                   class="btn btn-primary btn-floating m-1"
-                  style="background-color: #55acee"
+                  style="background-color: #1DB954"
                   href="#!"
                   role="button"
                   ><i class="fab fa-twitter"></i
                   ></a>
-  
+
                 <!-- Google -->
                 <a
                   class="btn btn-primary btn-floating m-1"
-                  style="background-color: #dd4b39"
+                  style="background-color: #1DB954"
                   href="#!"
                   role="button"
                   ><i class="fab fa-google"></i
                   ></a>
-  
+
                 <!-- Instagram -->
                 <a
                   class="btn btn-primary btn-floating m-1"
-                  style="background-color: #ac2bac"
+                  style="background-color: #1DB954"
                   href="#!"
                   role="button"
                   ><i class="fab fa-instagram"></i
                   ></a>
-  
+
                 <!-- Linkedin -->
                 <a
                   class="btn btn-primary btn-floating m-1"
-                  style="background-color: #0082ca"
+                  style="background-color: #1DB954"
                   href="#!"
                   role="button"
                   ><i class="fab fa-linkedin-in"></i
@@ -259,7 +231,7 @@
                 <!-- Github -->
                 <a
                   class="btn btn-primary btn-floating m-1"
-                  style="background-color: #333333"
+                  style="background-color: #1DB954"
                   href="#!"
                   role="button"
                   ><i class="fab fa-github"></i
@@ -271,13 +243,13 @@
           <!-- Section: Links -->
         </div>
         <!-- Grid container -->
-  
+
         <!-- Copyright -->
         <div
             class="text-center p-3"
-            style="background-color: rgba(0, 0, 0, 0.2)"
+            style="background-color: var(--bg-primary);"
             >
-          © 2025 Copyright:
+          © 2026 Copyright:
           <a class="text-white" href="https://jakemecca.com/"
             >jakemecca.com</a
             >
@@ -285,7 +257,7 @@
         <!-- Copyright -->
     </footer>
     <!-- END FOOTER -->
-    
+     
     <!-- Bootstrap -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 

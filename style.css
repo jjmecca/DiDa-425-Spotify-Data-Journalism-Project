@@ -347,10 +347,10 @@ text-align: center;
 }
 
 .accordion-button {
-    background-color: var(--bg-card);
-    color: var(--text-primary);
-    font-size: 20px;
-    border: 1px solid var(--border-color);
+    background-color: var(--bg-elevated);
+    color: var(--spotify-green);
+    font-weight: bold;
+    font-size: 22px;
   }
 
   .accordion-button:not(.collapsed) {

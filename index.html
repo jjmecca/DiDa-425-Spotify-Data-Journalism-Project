@@ -101,7 +101,7 @@
               <div class="row order-first align-items-center text-center">
                 <h2>Distribution of Playlist Characteristics by Keyword</h2>
               </div>
-              <div class="row align-items-center text-center" style="align-items: center;">
+              <div id="section1-content" class="row align-items-center text-center" style="align-items: center;">
                 <img style="width: 90%;" id="distribution_img" src="img/distribution/acousticness.png" class="img-fluid mt-3">
               </div>
             </div>
@@ -149,21 +149,12 @@
                 <div class="row order-first align-items-center justify-content-center" id="info2">
                   <div id="desc2">
                   <h1><strong>Clustering</strong></h1>
-                    <p>This bar chart shows police stops by race, with People of Color (POC) highlighted in red. The data reveals a clear disparity—POC are stopped more often than white individuals, with Black individuals facing the highest stop rate by far.<br><br></p>
-                    <hr>
-                    <div class="legend">
-                      <br>
-                      <h3>Legend</h3>
-                      <ul>
-                        <li><strong>1</strong> - Black</li>
-                        <li><strong>2</strong> - White Hispanic</li>
-                        <li><strong>3</strong> - Black Hispanic</li>
-                        <li><strong>4</strong> - White</li>
-                        <li><strong>5</strong> - Asian / Pacific Islander</li>
-                        <li><strong>6</strong> - Middle Eastern/Southwest Asian</li>
-                        <li><strong>7</strong> - American Indian/Alaskan Native</li>
-                      </ul>
-                    </div>
+                    <p>K-Means clustering was used to divide tracks into one of three different clusters. From there you can analyze the distribution of tracks for each keyword among the three clusters. A vast majority of tracks were in cluster zero, with less, but still a sizable amount more in cluster one. Cluster two was nearly empty, with the exception of tracks from the “sleeping” keyword. In fact most songs under that keyword ended up in cluster two. Cluster two is also by far the most distinct cluster. While the average for each attribute in cluster zero and one were all less than one standard deviation from the average of all tracks. Nearly every single attribute in cluster two is more than one standard deviation apart from the average. With the instrumentalness being over three standard deviations higher. 
+
+This suggests that sleeping playlists may have more distinct musical characteristics compared to other playlist types. While many playlist topics share similar musical characteristics, those associated with sleeping appear to be more unique. This is interesting because sleeping is a very specific listening context, where people may prefer certain types of music that are different from what they would normally listen to.
+
+<br><br></p>
+            
                   </div>
                     <button id="clusterButton" type="button" class="btn btn-secondary btn-lg active" style="margin-top: 15%; background-color: var(--bg-elevated); border-color:var(--spotify-green); color: var(--spotify-green); width: 100%;" onclick="switchCluster()">View Table</button>
                 </div>
@@ -198,21 +189,11 @@
 
       <div id="Section4" class="container-fluid">
         <div class="row">
-          <div class="col-8" style="padding-top: 100px; min-height: 100vh;">
+          <div class="col-8" id="section4-content" style="padding-top: 100px; min-height: 100vh;">
             <div class="row order-first align-items-center text-center">
               <h2 style="margin-bottom: 40px;">Total vs. Unique tracks per Artist</h2>
             </div>
-            <div class="chart-container">
-              <div id="datawrapper-vis-XxNZf">
-                  <script
-                      type="text/javascript"
-                      defer
-                      src="https://datawrapper.dwcdn.net/XxNZf/embed.js"
-                      charset="utf-8"
-                      data-target="#datawrapper-vis-XxNZf">
-                  </script>
-              </div>
-          </div>
+            <div style="min-height:561px" id="datawrapper-vis-E2Bxc"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/E2Bxc/embed.js" charset="utf-8" data-target="#datawrapper-vis-E2Bxc"></script><noscript><img src="https://datawrapper.dwcdn.net/E2Bxc/full.png" alt="Scatter Plot" /></noscript></div>
           </div>
           <div class="col-4" style="padding-top: 90px; padding-left: 50px;">
             <div class="row order-first align-items-center justify-content-center">
@@ -229,30 +210,24 @@
           </div>
         </div>
       </div>
-
       <div id="Section5" class="container-fluid">
         <div class="row">
-          <div class="col-8" id="mapSlide" style="padding-top: 65px; min-height: 100vh;">
-            <div class="row order-first align-items-center justify-content-center text-center">
-              <h2 id="mapTitle" style="margin-bottom: 20px;">Top Total & Unique Tracks</h2>
-              <div class="btn-group" role="group" aria-label="Basic radio toggle button group">
-                <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
-                <label class="btn btn-outline-primary" for="btnradio1"onclick="frisked()"> Frisked</label>
-                <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
-                <label class="btn btn-outline-primary" for="btnradio2"onclick="weapon()"> Weapon Found</label>
-                <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
-                <label class="btn btn-outline-primary" for="btnradio3"onclick="arrested()"> Arrested</label>
-              </div>
+          <div class="col-8" id="section5-content" style="padding-top: 60px; min-height: 100vh; align-items: center;">
+            <div class="row order-first align-items-center text-center">
+              <h2 id="mapTitle" style="margin-bottom: 15px;">Top Total & Unique Tracks</h2>
             </div>
             <div class="row justify-content-center align-items-center text-center" id="maps">
-              <canvas id="pieChart" style="padding-top: 30px;"></canvas>
+                <img id="map1" src="img/toptotal.png" class="img-fluid mx-2">
             </div>
           </div>
-          <div class="col-4" style="padding-top: 120px; padding-left: 50px;">
+          <div class="col-4" style="padding-top: 100px; padding-left: 50px; padding-right: 50px;">
             <div id="info">
               <div id="mapDesc" class="row order-first align-items-center">
                 <h1><strong>Top Tracks</strong></h1>
-                <p>This section visualizes what happened after police stops — whether individuals were frisked, arrested, or if a weapon was found. Around 35% of stops led to frisks, but few uncovered weapons or resulted in arrests. <br><hr></p><p>Use the buttons to switch between outcomes.</p>
+                <p>This map plots every recorded police stop across NYC, with each point color-coded by the race of the person stopped. Black individuals are overwhelmingly represented, making up the majority of stop locations throughout the city.</p>
+              </div>
+              <div id="popButtonContainer">
+                <button id="switchPop" type="button" class="btn btn-secondary btn-lg active" style="background-color: var(--bg-elevated); border-color:var(--spotify-green); color: var(--spotify-green);" onclick="switchPop()">View by Attribute</button>
               </div>
             </div>
           </div>
@@ -271,7 +246,7 @@
     <!-- END MAIN CONTENT-->
 
     <!-- BEGIN FOOTER -->
-    <footer class="text-center text-lg-start text-white" style="background-color: #121212">
+    <footer class="text-center text-lg-start text-white" style="background-color: var(--bg-secondary);">
         <!-- Grid container -->
         <div id="footer" class="container p-4 pb-0">
           <!-- Section: Links -->
@@ -372,7 +347,7 @@
         <!-- Copyright -->
         <div
             class="text-center p-3"
-            style="background-color: #181818"
+            style="background-color: var(--bg-primary);"
             >
           © 2026 Copyright:
           <a class="text-white" href="https://jakemecca.com/"

@@ -108,6 +108,29 @@ function switchPop() {
     });
 }
 
+gsap.from([document.getElementById('section1-content')], {
+    x: -60,
+    opacity: 0, 
+    duration: 2, 
+    scrollTrigger: {
+    trigger: "#Section1", 
+    start: "top 80%", // Start
+    end: "bottom 50%",
+    toggleActions: "restart none none none",
+    },
+});
+
+gsap.from([document.getElementById('section5-content')], {
+    x: -60,
+    opacity: 0, 
+    duration: 2, 
+    scrollTrigger: {
+    trigger: "#Section5", 
+    start: "top 80%", // Start
+    end: "bottom 50%",
+    toggleActions: "restart none none none",
+    },
+});
 
 gsap.from([document.getElementById('section2-content')], {
     x: -60,
@@ -115,6 +138,18 @@ gsap.from([document.getElementById('section2-content')], {
     duration: 2, 
     scrollTrigger: {
     trigger: "#Section2", 
+    start: "top 80%", // Start
+    end: "bottom 50%",
+    toggleActions: "restart none none none",
+    },
+});
+
+gsap.from([document.getElementById('section4-content')], {
+    x: -60,
+    opacity: 0, 
+    duration: 2, 
+    scrollTrigger: {
+    trigger: "#Section4", 
     start: "top 80%", // Start
     end: "bottom 50%",
     toggleActions: "restart none none none",
