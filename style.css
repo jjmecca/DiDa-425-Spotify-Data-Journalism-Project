@@ -111,11 +111,11 @@ footer{
     padding-top: 0px;
 }
 
-#Section1,#Section2,#Section3,#Section4{
+#Section1,#Section2,#Section3,#Section4,#Section5,#Section6{
     min-height: 100vh;
+    border-top: 5px dashed var(--dashed-line);
 }
-
-.col-8{
+#SectionEND{
     border-top: 5px dashed var(--dashed-line);
 }
 
@@ -125,38 +125,6 @@ footer{
     aspect-ratio: 2 / 1.2;
     margin: 0 auto;
 }
-
-table {
-    width: 65% !important;
-    height: auto;
-    border-collapse: collapse;
-    font-size: 25px;
-}
-
-th, td {
-    text-align: center;
-    color: var(--text-primary);
-    padding: 22px 30px;
-}
-
-
-th {
-    background-color: var(--spotify-green-dark);
-    color: var(--text-primary);
-}
-
-td{
-    color: var(--text-secondary);
-}
-
-tr:nth-child(even) {
-    background-color: var(--bg-card);
-}
-
-tr:nth-child(odd) {
-    background-color: var(--bg-secondary);
-}
-
 
 #info{
     opacity: 0;
