@@ -108,6 +108,77 @@ function switchPop() {
     });
 }
 
+/* const imgElement5 = document.getElementById('img5');
+const container5 = document.getElementById('title5');
+const desc5 = document.getElementById('desc5');
+
+gsap.from([imgElement5,container5], {
+    x: -60,
+    opacity: 0, 
+    duration: 2, 
+    scrollTrigger: {
+    trigger: "#img5", 
+    start: "top 80%", // Start
+    end: "bottom 50%",
+    toggleActions: "restart none none none",
+    },
+});
+let top = false;
+
+const topButton = document.getElementById('switchTop');
+
+function switchTop() {
+
+    // img and left container animation
+    gsap.to([imgElement5,container5], {
+        opacity: 0,
+        duration: 0.8,
+        x: -40,
+        overwrite: true,
+        onComplete: () => {
+        const top2 = 'img/toptotal.png';
+        const top1 = 'img/topunique.png';
+
+        container5.innerHTML = top ? 'Popularity' : 'Popularity';
+        imgElement5.src = top ? top1 : top2;
+        top = !top;
+
+        gsap.fromTo([imgElement5,container5],
+            { opacity: 0, x: -60},
+            { opacity: 1, x: 0, duration: 1, overwrite: true }
+        );
+        }
+    });
+
+
+    // right column animation
+    newDescHTML1 = `
+            <h1><strong>By Keyword</strong></h1>
+            <p>This map plots every recorded police stop across NYC, with each point color-coded by the race of the person stopped. Black individuals are overwhelmingly represented, making up the majority of stop locations throughout the city.</p>
+    `;
+    newDescHTML2 = `
+            <h1><strong>By Attribute</strong></h1>
+            <p>In this version of the map, the stops are color-coded by attribute: blue for male and red for female. Blue clearly dominates the map, showing that the vast majority of police stops involve male individuals, with female stops barely visible in comparison.</p><br>
+    `;
+    const newDescHTML5 = top ? newDescHTML1 : newDescHTML2;
+
+    gsap.to([desc5,topButton], {
+        opacity: 0,
+        duration: 0.8,
+        x: 20,
+        onComplete: () => {
+            desc5.innerHTML = newDescHTML5;
+            
+            topButton.textContent = top ? 'View by Keyword' : 'View by Attribute';
+
+            gsap.fromTo([desc5,topButton],
+                { opacity: 0, x: 20 },
+                { opacity: 1, x: 0, duration: 1 }
+            );
+        }
+    });
+} */
+
 gsap.from([document.getElementById('section1-content')], {
     x: -60,
     opacity: 0, 
@@ -120,17 +191,6 @@ gsap.from([document.getElementById('section1-content')], {
     },
 });
 
-gsap.from([document.getElementById('section5-content')], {
-    x: -60,
-    opacity: 0, 
-    duration: 2, 
-    scrollTrigger: {
-    trigger: "#Section5", 
-    start: "top 80%", // Start
-    end: "bottom 50%",
-    toggleActions: "restart none none none",
-    },
-});
 
 gsap.from([document.getElementById('section2-content')], {
     x: -60,

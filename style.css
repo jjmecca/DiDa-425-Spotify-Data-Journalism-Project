@@ -99,7 +99,7 @@ canvas{
     height: auto !important;
 }
 
-#title{
+#title,#title5{
     background-size: 100vw 100vh;
     background-repeat: no-repeat;
     background-color: var(--bg-primary);
