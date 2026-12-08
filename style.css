@@ -3,7 +3,7 @@
     --spotify-green-hover: #B6F36B;
     --spotify-green-dark: #238D4C;
 
-    --bg-main: #0f130f;
+    --bg-main: #0e120e;
     --bg-secondary: #101410;
     --bg-card: #080B09;
     --bg-elevated: #223026;
@@ -138,6 +138,7 @@ li{
 p{
     font-size: 18px;
     font-family: "Proxima Nova";
+    text-align: left;
 }
 
 #table_button:active,#map_button:active,#bar_button:active{
@@ -365,19 +366,15 @@ text-align: center;
     position: relative;
 }
 
-.flashing{
-    animation: flashing 1s infinite;
-}
-
-.source-code-pro{
-    animation: color-change2 10s infinite;
-}
-
 #btn-back-to-top {
     position: fixed;
     bottom: 20px;
     right: 20px;
     display: none;
+}
+
+.col-8{
+    padding-bottom:80px;
 }
 
 .col-4{

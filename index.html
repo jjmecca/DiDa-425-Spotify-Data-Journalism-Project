@@ -99,7 +99,7 @@
           <div class="row">
             <div class="container-fluid">
               <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 0px; padding-top: 50px; padding-left: 100px; padding-right: 100px;">
-                <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
+                <p style="font-size: 18px;">Before any formal analysis is done, let’s take a look at the distribution of each keyword for each musical attribute. This allows us to spot any big picture trends in the dataset as well as get a general feel for the make up of each key word. Below is a box and whiskers plot for each key word, showing the distribution of a togglable musical attribute.</p>
               </div>
             </div>
             <div class="col-8" style="padding-top: 30px; min-height: 50vh;">
@@ -116,8 +116,8 @@
               <div id="info">
                 <div class="row order-first align-items-center justify-content-center">
                   <h1><strong>Distribution</strong></h1>
-                    <p>This line chart displays the total number of stop-and-frisk incidents recorded each month of 2023. The data shows a gradual increase over time, culminating in a noticeable peak in October, which recorded the highest number of stops at 1,734. This spike highlights a significant surge in activity during that period.<br><br></p>
-                    <div class="dropdown">
+                    <p>The black line represents the range of the given attribute for each keyword, while the blue box shows the interquartile range of the attribute (the 25th through 75th percentile). The middle line represents the median value of the attribute. Keywords are sorted in ascending order by the median value for each attribute. <br><br></p>
+                    <div class="dropdown" style="margin-top: 40%;">
                       <button id="attribute" class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
                         Attribute
                       </button>
@@ -136,8 +136,10 @@
               </div>
             </div>
             <div class="container-fluid">
-              <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 0px; padding-left: 100px; padding-right: 100px;">
-                <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
+              <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 10px; padding-left: 100px; padding-right: 100px;">
+                <p style="font-size: 18px;">Immediately we see there are key and easy to spot differences between the numerous keywords in the dataset. Certain keywords are clumping together, both at the top and bottom of musical attributes. “Sleeping” can be found next to “tired” and “study”, while “superbowl”, “pregame”, and “club” can often be found next to each other on the opposite end of the spectrum. This intuitively checks out and is a good sanity check that people are not randomly creating these playlists and instead there are common attributes that they are looking for when creating these playlists for specific moods/purposes.<br><br>
+But what might be more interesting than the obvious trends, are where there is no discernable trend. For example with songs tempo, each keyword has nearly identical beats per minute. Combined with the fact that there is wide variation in the medians of other attributes that tempo is not affected by external factors that would cause a song to be put in one playlist or the other, and is instead constant. Similar (lack of) trends can be seen with keywords speechness and liveness indicating that those are two factors that playlist makers are not necessarily focusing on when creating playlists for a certain purpose.
+</p>
               </div>
             </div>
           </div>      
@@ -147,10 +149,10 @@
           <div class="row">
             <div class="container-fluid">
               <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 0px; padding-top: 50px; padding-left: 100px; padding-right: 100px;">
-                <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
+                <p style="font-size: 18px;">K-Means clustering was used to sort songs into three “clusters”. K-Means clustering is an algorithm that groups unlabeled data into k (in this case three) distinct clusters. Each data point belongs to only one cluster, represented by a central point (centroids) that is the mean of the points in that group. Every song in the dataset was put in one of the three clusters, the following graphs show characteristics of the distribution of key words in each cluster, and also how those clusters are composed. </p>
               </div>
             </div>
-            <div class="col-8" style="padding-top: 30px; min-height: 50vh;">
+            <div class="col-8" style="padding-top: 30px; padding-bottom: 40px; min-height: 50vh;">
               <div id="section2-content">
               <div class="row order-first align-items-center text-center">
                 <h2 id="clustering_title">Clustering</h2>
@@ -163,18 +165,18 @@
             <div class="col-4" style="padding-top: 30px; padding-left: 50px;">
               <div id="info">
                 <div class="row order-first align-items-center justify-content-center" id="info2">
-                  <div id="desc2">
                   <h1><strong>Clustering</strong></h1>
-                    <p>ushfiusdhif</p>
-            
+                  <div id="desc2">
+                    <p>The scatterplot shows the energy and valence of every track within the dataset. The average for each key word is highlighted in red. The trend between the two variables are extremely linear and there are distinct groups that form.</p>
                   </div>
-                    <button id="clusterButton" type="button" class="btn btn-secondary btn-lg active" style="margin-top: 15%; background-color: var(--bg-elevated); border-color:var(--spotify-green); color: var(--spotify-green); width: 100%;" onclick="switchCluster()">View Table</button>
+                  <button id="clusterButton" type="button" class="btn btn-secondary btn-lg active" style="margin-top: 60%; background-color: var(--bg-elevated); border-color:var(--spotify-green); color: var(--spotify-green); width: 100%;" onclick="switchCluster()">View Table</button>
                 </div>
               </div>
             </div>
             <div class="container-fluid">
-              <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 0px; padding-left: 100px; padding-right: 100px;">
-                <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
+              <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 10px; padding-left: 100px; padding-right: 100px;">
+                <p style="font-size: 18px;">It is very apparent that there are distinct differences between the three clusters, and they are mostly easily defined by how high/low energy the tracks are, this is consistent with the energy vs valence graph as well as the keywords that fall into. Cluster zero is the “default” this is where a majority of the tracks fall into. It is also the highest energy cluster, expected for events that are generally high energy such as “workout” or “club”, but interestingly “nostalgia” and all the different decades also fall primarily in this cluster. Suggesting that when creating these playlists, users are defaulting to more popular tracks that tend to fit into the more standard sound. Cluster one is similar to cluster zero, but is generally more acoustic and lower energy. This is where many of the keywords focused on emotions fall into.
+                  <br><br>Cluster two is by far the most interesting and highlights the biggest outlier. It is composed almost entirely of tracks that fall under the “sleeping” keyword, with a large majority of said tracks falling into the cluster, and barely any other keywords appear in it at all. The centroid of the cluster is also significantly different from the other two. With nearly every attribute being multiple standard deviations away from the mean dataset. This follows from the tracks associated with “sleeping” are not music that people listen to in other contexts, something unique to the keyword. Due to humans natural circadian rhythms, songs that people want to listen to help fall asleep will be much lower energy and easygoing, something that is highlighted in the above graphs. </p>
               </div>
             </div>
           </div>      
@@ -207,7 +209,7 @@
             </div>
           </div>
           <div class="container-fluid">
-              <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 0px; padding-left: 100px; padding-right: 100px;">
+              <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 10px; padding-left: 100px; padding-right: 100px;">
                 <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
               </div>
             </div>
@@ -232,16 +234,11 @@
               <div id="info">
                 <h1><strong>total vs unique</strong></h1><!-- Disparity by Borough -->
                 <p>This table ranks the five NYC boroughs based on the ratio of POC stop percentage to POC population percentage. A higher ratio indicates greater disparity—where People of Color are stopped at rates far exceeding their representation. Staten Island ranks highest, with a ratio of 1.78, suggesting the most disproportionate policing.</p>
-                <hr>
-                <h4>Where does the data come from?</h4>
-                <p>Data is sourced from the U.S. Census and the NYC Stop-and-Frisk dataset. Ratios were calculated by dividing the percentage of stops involving POC by the POC population percentage in each borough.</p>
-                <p style="margin-top: 20%;">View the original data:</p>
-                <button id="table_button" type="button" class="btn btn-secondary btn-lg active" style="background-color: var(--bg-elevated); border-color:var(--spotify-green); color: var(--spotify-green); width: 100%;" onclick="replaceTable()">Switch Table</button>
               </div>
             </div>
           </div>
           <div class="container-fluid">
-              <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 0px; padding-left: 100px; padding-right: 100px;">
+              <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 10px; padding-left: 100px; padding-right: 100px;">
                 <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
               </div>
             </div>
@@ -270,12 +267,12 @@
                 <p>This map plots every recorded police stop across NYC, with each point color-coded by the race of the person stopped. Black individuals are overwhelmingly represented, making up the majority of stop locations throughout the city.</p>
               </div>
               <div id="topButtonContainer">
-                <button id="switchTop" type="button" class="btn btn-secondary btn-lg active" style="background-color: var(--bg-elevated); border-color:var(--spotify-green); color: var(--spotify-green);" onclick="switchTop()">View by Attribute</button>
+                <button id="switchTop" type="button" class="btn btn-secondary btn-lg active" style="background-color: var(--bg-elevated); border-color:var(--spotify-green); color: var(--spotify-green); width: 100%;" onclick="switchTop()">View by Total</button>
               </div>
             </div>
           </div>
           <div class="container-fluid">
-              <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 0px; padding-left: 100px; padding-right: 100px;">
+              <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 10px; padding-left: 100px; padding-right: 100px;">
                 <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
               </div>
             </div>

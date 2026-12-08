@@ -219,7 +219,7 @@ gsap.from([document.getElementById('section4-content')], {
 
 let cluster = 0;
 
-const cluster1 = `<img src="img/cluster2.png" class="img-fluid mx-2">`;
+const cluster1 = `<img src="img/cluster2.png" class="img-fluid mx-2"><br><br><br>`;
 
 const cluster2 = `<div style="min-height:100%" id="datawrapper-vis-l3Zd4">
     <iframe src="https://datawrapper.dwcdn.net/l3Zd4/"
@@ -227,22 +227,17 @@ const cluster2 = `<div style="min-height:100%" id="datawrapper-vis-l3Zd4">
         title="Scatter Plot"></iframe>
 </div>`;
 
-const cluster3 = `<img src="img/cluster3.png" class="img-fluid mx-2">`;
+const cluster3 = `<img src="img/cluster3.png" class="img-fluid mx-2"><br><br><br><br>`;
 
 const visuals = [cluster2, cluster1, cluster3];
 
 const descriptions = [
-    `<h1><strong>Clustering by Keyword</strong></h1>
-     <p>Description for the first visualization.</p>`,
-
-    `<h1><strong>Clustering by Attribute</strong></h1>
-     <p>Description for the second visualization.</p>`,
-
-    `<h1><strong>Third Visualization</strong></h1>
-     <p>Description for the third visualization.</p>`
+    `The scatterplot shows the energy and valence of every track within the dataset. The average for each key word is highlighted in red. The trend between the two variables are extremely linear and there are distinct groups that form.`,
+    `The table shows the distribution among the three clusters from each key word. Displaying trends in how songs from the same keyword tend to also fall in the same cluster. The same three groups as the energy vs valence graph are present here.`,
+    `The heatmap shows the characteristics of each centroid. Showing how many standard deviations above or below the mean for each attribute each cluster is. <br><br>`
 ];
 
-const labels = ["View Scatterplot", "View Third Option", "View First Option"];
+const labels = ["View Table", "View Heatmap", "View Scatterplot"];
 
 function switchCluster() {
     cluster = (cluster + 1) % 3;
