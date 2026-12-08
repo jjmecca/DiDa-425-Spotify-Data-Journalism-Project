@@ -186,7 +186,7 @@ But what might be more interesting than the obvious trends, are where there is n
         <div class="row">
           <div class="container-fluid">
               <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 0px; padding-top: 50px; padding-left: 100px; padding-right: 100px;">
-                <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
+                <p style="font-size: 18px;">To better understand what influences song popularity, let's examine how popularity relates to both playlist keywords and individual musical attributes. These visualizations allow us to identify which playlist themes tend to feature more popular songs and which musical characteristics have the strongest relationships with popularity.</p>
               </div>
             </div>
           <div class="col-8" id="mapSlide" style="padding-top: 30px; min-height: 50vh; align-items: center;">
@@ -201,7 +201,7 @@ But what might be more interesting than the obvious trends, are where there is n
             <div id="info">
               <div id="mapDesc" class="row order-first align-items-center">
                 <h1><strong>Popularity</strong></h1>
-                <p>This map plots every recorded police stop across NYC, with each point color-coded by the race of the person stopped. Black individuals are overwhelmingly represented, making up the majority of stop locations throughout the city.</p>
+                <p>The bar chart compares the ratio of songs with above-average popularity to those with below-average popularity for each keyword. The dashed vertical line at 1 represents an equal number of songs above and below average popularity. Ratios greater than 1 indicate more above-average popularity songs, while ratios below 1 indicate more below-average popularity songs.</p>
               </div>
               <div id="popButtonContainer">
                 <button id="switchPop" type="button" class="btn btn-secondary btn-lg active" style="background-color: var(--bg-elevated); border-color:var(--spotify-green); color: var(--spotify-green);" onclick="switchPop()">View by Attribute</button>
@@ -210,7 +210,7 @@ But what might be more interesting than the obvious trends, are where there is n
           </div>
           <div class="container-fluid">
               <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 10px; padding-left: 100px; padding-right: 100px;">
-                <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
+                <p style="font-size: 18px;">We can see that both playlist themes and musical characteristics show interesting relationships with song popularity. "Superbowl" and decade-based keywords, particularly "10s" and "80s," have some of the highest ratios of above-average popularity songs. In contrast, keywords such as "sleeping," "angry," and "holidays" tend to have more below-average popularity songs. When looking at musical attributes, loudness and energy have the strongest positive correlations with popularity, while acousticness has the strongest negative correlation. However, these correlations are relatively weak overall, suggesting that neither playlist keywords nor individual musical attributes alone fully explain a song's popularity.</p>
               </div>
             </div>
         </div>
@@ -220,7 +220,7 @@ But what might be more interesting than the obvious trends, are where there is n
         <div class="row">
           <div class="container-fluid">
               <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 0px; padding-top: 50px; padding-left: 100px; padding-right: 100px;">
-                <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
+                <p style="font-size: 18px;">To better understand which artists appear most frequently throughout the dataset, let's compare the total number of tracks associated with each artist to the number of unique tracks they have. This scatterplot helps identify patterns in artist representation, showing whether artists appear across many playlists through a large variety of songs or repeated appearances of the same tracks.</p>
               </div>
             </div>
           <div class="col-8" id="section4-content" style="padding-top: 30px; min-height: 50vh;">
@@ -232,14 +232,14 @@ But what might be more interesting than the obvious trends, are where there is n
           <div class="col-4" style="padding-top: 30px; padding-left: 50px;">
             <div class="row order-first align-items-center justify-content-center">
               <div id="info">
-                <h1><strong>total vs unique</strong></h1><!-- Disparity by Borough -->
-                <p>This table ranks the five NYC boroughs based on the ratio of POC stop percentage to POC population percentage. A higher ratio indicates greater disparity—where People of Color are stopped at rates far exceeding their representation. Staten Island ranks highest, with a ratio of 1.78, suggesting the most disproportionate policing.</p>
+                <h1><strong>Artist Representation</strong></h1>
+                <p>Each point represents an individual artist. The x-axis shows the number of unique tracks associated with that artist, while the y-axis shows their total track count across the dataset. The diagonal line represents where these two values would be equal. Points farther above this line indicate artists whose tracks appear more frequently through repeated appearances across playlists.</p>
               </div>
             </div>
           </div>
           <div class="container-fluid">
               <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 10px; padding-left: 100px; padding-right: 100px;">
-                <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
+                <p style="font-size: 18px;">The scatterplot shows a clear positive relationship between the number of unique tracks an artist has and their total track count. Most artists are concentrated in the bottom-left corner, suggesting that the majority have relatively few tracks represented in the dataset. However, a small number of artists stand out with significantly higher counts in both categories. Some artists also appear much farther above the diagonal line, suggesting that certain tracks are repeated across multiple playlists more frequently than others. Overall, this highlights how a relatively small group of artists receives a much larger share of representation throughout the dataset.</p>
               </div>
             </div>
         </div>

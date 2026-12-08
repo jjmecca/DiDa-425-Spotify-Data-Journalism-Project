@@ -2,7 +2,7 @@
 gsap.set("#info", { opacity: 0, x: 20 });
 
 ScrollTrigger.batch("#info", {
-start: "top 50%",
+start: "top 100%",
 end: "bottom",
 onEnter: batch => {
     gsap.to(batch, {
@@ -83,11 +83,11 @@ function switchPop() {
     // right column animation
     newDescHTML1 = `
             <h1><strong>By Keyword</strong></h1>
-            <p>This map plots every recorded police stop across NYC, with each point color-coded by the race of the person stopped. Black individuals are overwhelmingly represented, making up the majority of stop locations throughout the city.</p>
+            <p>The bar chart compares the ratio of songs with above-average popularity to those with below-average popularity for each keyword. The dashed vertical line at 1 represents an equal number of songs above and below average popularity. Ratios greater than 1 indicate more above-average popularity songs, while ratios below 1 indicate more below-average popularity songs.</p>
     `;
     newDescHTML2 = `
             <h1><strong>By Attribute</strong></h1>
-            <p>In this version of the map, the stops are color-coded by attribute: blue for male and red for female. Blue clearly dominates the map, showing that the vast majority of police stops involve male individuals, with female stops barely visible in comparison.</p><br>
+            <p>The bar chart displays the Spearman correlation between each musical attribute and song popularity. Positive values indicate that higher values of an attribute tend to be associated with higher popularity, while negative values indicate the opposite. Values closer to zero represent weaker relationships.</p><br>
     `;
     const newDescHTML = pop ? newDescHTML1 : newDescHTML2;
 
