@@ -108,76 +108,70 @@ function switchPop() {
     });
 }
 
-/* const imgElement5 = document.getElementById('img5');
-const container5 = document.getElementById('title5');
+
+let showingUnique = false; // Initial graph is Total
+
+const imgElement5 = document.getElementById('img5');
 const desc5 = document.getElementById('desc5');
-
-gsap.from([imgElement5,container5], {
-    x: -60,
-    opacity: 0, 
-    duration: 2, 
-    scrollTrigger: {
-    trigger: "#img5", 
-    start: "top 80%", // Start
-    end: "bottom 50%",
-    toggleActions: "restart none none none",
-    },
-});
-let top = false;
-
 const topButton = document.getElementById('switchTop');
 
 function switchTop() {
 
-    // img and left container animation
-    gsap.to([imgElement5,container5], {
+    showingUnique = !showingUnique;
+
+    // Determine which graph to display
+    const newImage = showingUnique
+        ? 'img/topunique.png'
+        : 'img/toptotal.png';
+
+    // Left column animation
+    gsap.to(imgElement5, {
         opacity: 0,
         duration: 0.8,
         x: -40,
         overwrite: true,
         onComplete: () => {
-        const top2 = 'img/toptotal.png';
-        const top1 = 'img/topunique.png';
 
-        container5.innerHTML = top ? 'Popularity' : 'Popularity';
-        imgElement5.src = top ? top1 : top2;
-        top = !top;
+            imgElement5.src = newImage;
 
-        gsap.fromTo([imgElement5,container5],
-            { opacity: 0, x: -60},
-            { opacity: 1, x: 0, duration: 1, overwrite: true }
-        );
-        }
-    });
-
-
-    // right column animation
-    newDescHTML1 = `
-            <h1><strong>By Keyword</strong></h1>
-            <p>This map plots every recorded police stop across NYC, with each point color-coded by the race of the person stopped. Black individuals are overwhelmingly represented, making up the majority of stop locations throughout the city.</p>
-    `;
-    newDescHTML2 = `
-            <h1><strong>By Attribute</strong></h1>
-            <p>In this version of the map, the stops are color-coded by attribute: blue for male and red for female. Blue clearly dominates the map, showing that the vast majority of police stops involve male individuals, with female stops barely visible in comparison.</p><br>
-    `;
-    const newDescHTML5 = top ? newDescHTML1 : newDescHTML2;
-
-    gsap.to([desc5,topButton], {
-        opacity: 0,
-        duration: 0.8,
-        x: 20,
-        onComplete: () => {
-            desc5.innerHTML = newDescHTML5;
-            
-            topButton.textContent = top ? 'View by Keyword' : 'View by Attribute';
-
-            gsap.fromTo([desc5,topButton],
-                { opacity: 0, x: 20 },
-                { opacity: 1, x: 0, duration: 1 }
+            gsap.fromTo(imgElement5,
+                { opacity: 0, x: -60 },
+                { opacity: 1, x: 0, duration: 1, overwrite: true }
             );
         }
     });
-} */
+
+    // Right column descriptions
+    const newDescHTML = showingUnique
+        ? `
+            <h1><strong>By Unique Songs</strong></h1>
+            <p>This graph highlights the artists with the greatest number of unique tracks across playlists. Unlike total song counts, repeated appearances of the same track are only counted once, showing which artists have the widest variety of individual songs represented in the dataset.</p>
+        `
+        : `
+            <h1><strong>By Total Songs</strong></h1>
+            <p>This graph displays the artists whose songs appear most frequently across all playlists, counting every occurrence. Higher totals indicate that an artist's songs appear more often throughout the dataset, including repeated appearances of the same track across different playlists.</p>
+        `;
+
+    gsap.to([desc5, topButton], {
+        opacity: 0,
+        duration: 0.8,
+        x: 20,
+        overwrite: true,
+        onComplete: () => {
+
+            desc5.innerHTML = newDescHTML;
+
+            topButton.textContent = showingUnique
+                ? 'View by Total Songs'
+                : 'View by Unique Songs';
+
+            gsap.fromTo([desc5, topButton],
+                { opacity: 0, x: 20 },
+                { opacity: 1, x: 0, duration: 1, overwrite: true }
+            );
+        }
+    });
+}
 
 gsap.from([document.getElementById('section1-content')], {
     x: -60,
@@ -190,7 +184,6 @@ gsap.from([document.getElementById('section1-content')], {
     toggleActions: "restart none none none",
     },
 });
-
 
 gsap.from([document.getElementById('section2-content')], {
     x: -60,
@@ -216,6 +209,17 @@ gsap.from([document.getElementById('section4-content')], {
     },
 });
 
+gsap.from([document.getElementById('section5-content')], {
+    x: -60,
+    opacity: 0, 
+    duration: 2, 
+    scrollTrigger: {
+    trigger: "#Section5", 
+    start: "top 80%", // Start
+    end: "bottom 50%",
+    toggleActions: "restart none none none",
+    },
+});
 
 let cluster = 0;
 

@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <!-- Bootstrap -->
     <link href="libs/bootstrap.min.css" rel="stylesheet">
     <!-- p5js -->
@@ -51,7 +52,7 @@
                 </ul>
               </li>
               <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-              <li class="nav-item"><a class="nav-link active" href="#scrollspyHeading6">Contact Us</a></li>
+              <li class="nav-item"><a class="nav-link active" href="#scrollspyHeading6">Contact</a></li>
             </ul>
           </div>
         </div>
@@ -249,12 +250,12 @@ But what might be more interesting than the obvious trends, are where there is n
         <div class="row">
           <div class="container-fluid">
               <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 0px; padding-top: 50px; padding-left: 100px; padding-right: 100px;">
-                <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
+                <p style="font-size: 18px;">To better understand which artists are most represented throughout the dataset, let's look at the artists with the highest number of total and unique songs across playlists. Comparing these two measurements allows us to identify which artists appear most frequently overall and which have the widest variety of individual tracks represented in the dataset.</p>
               </div>
             </div>
           <div class="col-8" id="section5-content" style="padding-top: 30px; min-height: 50vh; align-items: center;">
             <div class="row order-first align-items-center text-center">
-              <h2 id="title5" style="margin-bottom: 15px;">Top Total & Unique Tracks</h2>
+              <h2 id="title5" style="margin-bottom: 15px;">Top Artists</h2>
             </div>
             <div class="row justify-content-center align-items-center text-center" id="maps">
                 <img id="img5" src="img/toptotal.png" class="img-fluid mx-2">
@@ -263,17 +264,17 @@ But what might be more interesting than the obvious trends, are where there is n
           <div class="col-4" style="padding-top: 30px; padding-left: 50px; padding-right: 50px;">
             <div id="info">
               <div id="desc5" class="row order-first align-items-center">
-                <h1><strong>Top Tracks</strong></h1>
-                <p>This map plots every recorded police stop across NYC, with each point color-coded by the race of the person stopped. Black individuals are overwhelmingly represented, making up the majority of stop locations throughout the city.</p>
+                <h1><strong>By Total Songs</strong></h1>
+                <p>This graph displays the artists whose songs appear most frequently across all playlists, counting every occurrence. Higher totals indicate that an artist's songs appear more often throughout the dataset, including repeated appearances of the same track across different playlists.</p>
               </div>
               <div id="topButtonContainer">
-                <button id="switchTop" type="button" class="btn btn-secondary btn-lg active" style="background-color: var(--bg-elevated); border-color:var(--spotify-green); color: var(--spotify-green); width: 100%;" onclick="switchTop()">View by Total</button>
+                <button id="switchTop" type="button" class="btn btn-secondary btn-lg active" style="background-color: var(--bg-elevated); border-color:var(--spotify-green); color: var(--spotify-green); width: 100%; margin-top: 90%;" onclick="switchTop()">View by Unique Songs</button>
               </div>
             </div>
           </div>
           <div class="container-fluid">
               <div class="row order-first align-items-center text-center" style="background-color: var(--bg-main); padding-bottom: 50px; padding-top: 10px; padding-left: 100px; padding-right: 100px;">
-                <p style="font-size: 18px;">This site is an exploration of NYPD stop-and-frisk data (2023) with a focus on racial disparities. The majority of stops have targeted people of color, Black individuals in particular, raising serious concerns about bias, legality, and public safety. Through data visualizations, I highlight the patterns and impact of these practices.</p>
+                <p style="font-size: 18px;">Soothing Oasis and Taylor Swift stand out as the two most represented artists in both graphs. However, the rankings change considerably when comparing total and unique songs. Artists such as Rihanna, Britney Spears, and Beyoncé rank much higher by unique songs than by total appearances, suggesting that they have a wider variety of tracks represented across playlists. Meanwhile, Soothing Oasis maintains a particularly large lead in total appearances, suggesting that its tracks are frequently repeated throughout the dataset. Overall, this comparison highlights the difference between artists appearing frequently because of repeated songs and artists being represented through a larger variety of unique tracks.</p>
               </div>
             </div>
         </div>
@@ -304,7 +305,7 @@ But what might be more interesting than the obvious trends, are where there is n
                   About Me
                 </h6>
                 <p>
-                  Hello! My name is Jake Mecca and I am from Long Island. I am a Mathematics and Digital & Data Studies student studying at Binghamton University!
+                  Hello! My name is Jake Mecca and I am from Long Island. I am a Data Science and Digital & Data Studies student studying at Binghamton University!
                 </p>
               </div>
               <!-- Grid column -->
@@ -319,68 +320,31 @@ But what might be more interesting than the obvious trends, are where there is n
               <!-- Grid column -->
               <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
                 <h6 id='scrollspyHeading6' class="text-uppercase mb-4 font-weight-bold">Contact</h6>
-                <p><i class="fas fa-home mr-3"></i> jaketmecca@gmail.com</p>
-                <p><i class="fas fa-envelope mr-3"></i> email2@gmail.com</p>
-                <p><i class="fas fa-phone mr-3"></i> email3@gmail.com</p>
+                <p>jaketmecca@gmail.com</p>
               </div>
               <!-- Grid column -->
 
               <!-- Grid column -->
               <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
-                <h6 class="text-uppercase mb-4 font-weight-bold">Follow us!</h6>
+                <h6 class="text-uppercase mb-4 font-weight-bold">Follow me!</h6>
 
-                <!-- Facebook -->
-                <a
-                  class="btn btn-primary btn-floating m-1"
-                  style="background-color: #1DB954"
-                  href="#!"
-                  role="button"
-                  ><i class="fab fa-facebook-f"></i
-                  ></a>
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/jake-mecca-729109303/"
+                  target="_blank"
+                  class="social-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+                    </svg>
+                </a>
 
-                <!-- Twitter -->
-                <a
-                  class="btn btn-primary btn-floating m-1"
-                  style="background-color: #1DB954"
-                  href="#!"
-                  role="button"
-                  ><i class="fab fa-twitter"></i
-                  ></a>
-
-                <!-- Google -->
-                <a
-                  class="btn btn-primary btn-floating m-1"
-                  style="background-color: #1DB954"
-                  href="#!"
-                  role="button"
-                  ><i class="fab fa-google"></i
-                  ></a>
-
-                <!-- Instagram -->
-                <a
-                  class="btn btn-primary btn-floating m-1"
-                  style="background-color: #1DB954"
-                  href="#!"
-                  role="button"
-                  ><i class="fab fa-instagram"></i
-                  ></a>
-
-                <!-- Linkedin -->
-                <a
-                  class="btn btn-primary btn-floating m-1"
-                  style="background-color: #1DB954"
-                  href="#!"
-                  role="button"
-                  ><i class="fab fa-linkedin-in"></i
-                  ></a>
-                <!-- Github -->
-                <a
-                  class="btn btn-primary btn-floating m-1"
-                  style="background-color: #1DB954"
-                  href="#!"
-                  role="button"
-                  ><i class="fab fa-github"></i
-                  ></a>
+                <!-- GitHub -->
+                <a href="https://github.com/jjmecca"
+                  target="_blank"
+                  class="social-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.05-1.42-4.05-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.53.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.3c0 .32.22.69.83.58A12 12 0 0 0 12 .5z"/>
+                    </svg>
+                </a>
               </div>
             </div>
             <!--Grid row-->
@@ -411,10 +375,6 @@ But what might be more interesting than the obvious trends, are where there is n
 
     <!-- GSAP -->
     <script src="js/gsap.js"></script>
-    <script src="js/barchart.js"></script>
-    <script src="js/piechart.js"></script>
-    <script src="js/linegraph.js"></script>
-    <script src="js/titlegraph.js"></script>
 
     <script>//Get the button
       let mybutton = document.getElementById("btn-back-to-top");

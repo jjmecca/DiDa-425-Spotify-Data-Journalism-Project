@@ -474,3 +474,29 @@ text-align: center;
     display: block;
     border: none;
 }
+
+.social-icon {
+    background-color: #1DB954;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icon svg {
+    width: 22px;
+    height: 22px;
+    transform: translateX(-10px);
+    fill: currentColor;
+}
+
+.social-icon:hover {
+    background-color: #168f42;
+    transform: translateY(-3px);
+}
